@@ -1,0 +1,21 @@
+{% extends "_base.html" %}
+{% block content %}
+<div class="annex-tag">Annexure-IX</div>
+<h1 class="doc">CHECK LIST FOR SUBMISSION OF ONLINE BID</h1>
+<h2 class="sub">(Scanned legible photo copies of authenticated documents, with signatures and company seal, to be submitted)</h2>
+<p class="ref">Bidder: <b>{{ firm.legal_name }}</b> &nbsp;|&nbsp; PAN {{ firm.pan }} &nbsp;|&nbsp; GSTIN {{ firm.gstin }}</p>
+
+<table class="form">
+  <tr><th style="width:7%">S.No</th><th>Document</th><th style="width:13%">Uploaded</th></tr>
+  {% for row in checklist %}
+  <tr>
+    <td>{{ loop.index }}</td>
+    <td>{{ row.doc }}{% if row.note %}<br><span class="muted">{{ row.note }}</span>{% endif %}</td>
+    <td style="text-align:center"><b>{{ row.status }}</b></td>
+  </tr>
+  {% endfor %}
+</table>
+<p class="muted" style="margin-top:10px">
+Generated automatically from the firm master record on {{ today }}. Items marked <b>TO ATTACH</b> are
+pending physical/scanned enclosure and must be uploaded before bid submission.</p>
+{% endblock %}

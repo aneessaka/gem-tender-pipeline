@@ -1,0 +1,168 @@
+{
+  "extraction_meta": {
+    "source_file": "sample_tender.pdf",
+    "pages": 26,
+    "text_layer_present": false,
+    "extraction_mode": "vision_llm_ocr",
+    "model": "gemini-2.5-flash",
+    "extracted_at": "2026-09-12",
+    "overall_confidence": 0.93,
+    "notes": [
+      "PDF produced by Adobe Scan for Android - zero embedded text, full page-image OCR required.",
+      "Annexure-VIII arithmetic is internally inconsistent in the source: 25595.58 x 28 = 716676.24/month, but the total line reads '694032.08 x 24'. 17200230 / 24 = 716676.25, so the 694032.08 figure appears to be a typo in the tender. Threshold math uses the stated total of 17200230."
+    ]
+  },
+  "tender": {
+    "tender_ref": "F. 8(12)/25-26/JMH",
+    "gem_bid_no": null,
+    "buyer": "Office of the Medical Superintendent, Dr. N.C. Joshi Memorial Hospital, Govt. of NCT of Delhi, Karol Bagh, New Delhi-110005",
+    "title": "Notice Inviting Tender for Nursing Orderlies on Outsourced Basis",
+    "item_category": "Healthcare Human Resource Outsourcing Services",
+    "bid_system": "Single packet",
+    "quantity": {"value": 28, "unit": "Nursing Orderlies"},
+    "estimated_value_inr": 17200230,
+    "estimated_value_basis": "Approx. for 2 years including G.S.T.",
+    "contract_period_months": 24,
+    "extension_months": 12,
+    "bid_validity_days": 120
+  },
+  "qualification_criteria": [
+    {
+      "id": "TURNOVER",
+      "label": "Minimum 3-year average annual turnover",
+      "source_clause": "2.4",
+      "source_page": 2,
+      "rule": "avg_annual_turnover >= 40% of estimated tender value",
+      "pct_of_tender_value": 40,
+      "threshold_inr": 6880092,
+      "financial_years": ["2023-24", "2024-25", "2025-26"],
+      "evidence_required": "CA-certified turnover statement + audited balance sheet",
+      "mse_relaxation_offered_by_buyer": false,
+      "mse_relaxation_note": "Buyer has NOT extended any MSE/Startup turnover waiver in this tender. GeM default relaxation is optional for the buyer and is absent from clause 2.4 and from the ATC. Turnover is therefore a hard gate for every firm.",
+      "confidence": 0.96
+    },
+    {
+      "id": "EXPERIENCE",
+      "label": "Past experience - trained manpower supply",
+      "source_clause": "6.1 (xvii)",
+      "source_page": 3,
+      "rule": "count of completed work orders in preceding 24 months for GOI / GNCTD / autonomous bodies / institutions / private sector >= 1",
+      "lookback_months": 24,
+      "min_orders": 1,
+      "single_order_value_inr": null,
+      "single_order_value_note": "No explicit single-order value threshold stated. Buyer requires the total number of works completed plus statutory auditor certificate (6.1 xiv). Recommended internal bar: at least 1 order >= 40% of tender value for a defensible technical score.",
+      "recommended_single_order_inr": 6880092,
+      "evidence_required": "Work orders / completion certificates + statutory auditor certificate",
+      "mse_relaxation_offered_by_buyer": false,
+      "confidence": 0.88
+    },
+    {
+      "id": "EMD",
+      "label": "Bid Security / EMD",
+      "source_clause": "8.4, 8.5, 14.2",
+      "source_page": 4,
+      "amount_inr": 344005,
+      "basis": "2% of bid value",
+      "instrument": "FDR or Bank Guarantee from a nationalised commercial bank, in favour of Medical Superintendent, Dr. N.C. Joshi Memorial Hospital",
+      "physical_copy_required": true,
+      "physical_copy_note": "EMD must ALSO be submitted in a sealed envelope at the hospital, not only uploaded on GeM.",
+      "exemption": {
+        "available": true,
+        "who": "MSME / Startup",
+        "condition": "Udyam certificate must carry NIC group Division-78 (employment activities). Any other NIC code does NOT get the exemption.",
+        "required_nic_division": "78",
+        "additional_document": "Bid Security Declaration"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "LOCAL_OFFICE",
+      "label": "Registered office in Delhi / NCR",
+      "source_clause": "1, Annexure-II",
+      "source_page": 1,
+      "rule": "registered_office_state in [Delhi, NCR]",
+      "accepted_proof": "Registered rent agreement (sub-registrar) / GST certificate / company registration / agency legal status, plus duly filled Annexure-II on firm letterhead",
+      "confidence": 0.94
+    },
+    {
+      "id": "STATUTORY",
+      "label": "Statutory registrations",
+      "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+      "source_page": 3,
+      "required": ["PAN", "GST", "EPF", "ESIC", "CLRA_LICENCE"],
+      "headcount_declaration": "Firm must confirm it employs more than 20 employees",
+      "confidence": 0.92
+    },
+    {
+      "id": "BLACKLISTING",
+      "label": "Non-blacklisting / no criminal liability",
+      "source_clause": "17.2, Annexure-X",
+      "source_page": 6,
+      "rule": "no active blacklisting by any Government agency; no anti-corruption/CBI case pending; no conviction",
+      "declaration_format": "Annexure-X on Rs.100 non-judicial stamp paper",
+      "confidence": 0.97
+    },
+    {
+      "id": "CLASS_I_MII",
+      "label": "Class-I local supplier / MII percentage",
+      "rule": null,
+      "applicable": false,
+      "note": "No Make-in-India / Class-I local content clause appears in this tender. It is a pure manpower-services bid. The checker keeps the field so the same engine handles goods tenders where MII does apply.",
+      "confidence": 0.9
+    },
+    {
+      "id": "ONE_BID_PER_BIDDER",
+      "label": "One bid per bidder",
+      "source_clause": "3",
+      "source_page": 2,
+      "rule": "A bidder may submit only ONE tender. Participation in more than one bid makes the bids liable to rejection.",
+      "multi_firm_risk": "HIGH",
+      "multi_firm_note": "Critical for a multi-entity bidder. Firms sharing a director, proprietor, signatory, address, phone or email can be read as the same bidder. The screener must surface a collision warning before more than one firm is submitted against this tender.",
+      "confidence": 0.97
+    }
+  ],
+  "commercials": {
+    "performance_security_pct": 5,
+    "performance_security_inr": 860012,
+    "performance_security_instrument": "FDR / Bank Guarantee, valid 60 days beyond contract completion",
+    "minimum_wage_basis": {
+      "order_ref": "F.No. (142)/02/MW/VII/Part file/211-241 dated 15.04.2025",
+      "effective_from": "2025-04-01",
+      "minimum_wage_unskilled_inr": 18456.00,
+      "epf_inr": 1950.00,
+      "esi_inr": 599.82,
+      "subtotal_inr": 21005.82,
+      "vendor_service_charge_pct": 3.85,
+      "vendor_service_charge_inr": 808.72,
+      "gst_pct": 18,
+      "gst_inr": 3781.04,
+      "per_person_per_month_inr": 25595.58
+    }
+  },
+  "required_annexures": [
+    {"code": "I", "title": "Tender Form", "medium": "plain", "stamp_paper": null, "photo_required": true},
+    {"code": "II", "title": "Proof of Delhi Office Address", "medium": "letterhead", "stamp_paper": null},
+    {"code": "VII", "title": "Undertaking - issue of uniform / ID card / ESIC card", "medium": "letterhead", "stamp_paper": null},
+    {"code": "VIII", "title": "Price Bid Format", "medium": "plain", "stamp_paper": null},
+    {"code": "IX", "title": "Check List for submission of online bid", "medium": "plain", "stamp_paper": null},
+    {"code": "X", "title": "Undertaking regarding no criminal liability / non-blacklisting", "medium": "stamp_paper", "stamp_paper": "Rs.100 non-judicial"}
+  ],
+  "post_award_annexures": [
+    {"code": "III", "title": "Service Level Agreement", "stamp_paper": "Rs.100 non-judicial"},
+    {"code": "IV", "title": "Undertaking by outsourced manpower", "stamp_paper": "Rs.10 non-judicial"},
+    {"code": "V", "title": "Monthly wage disbursement certificate", "medium": "letterhead"},
+    {"code": "VI", "title": "Details of nursing orderlies deployed", "medium": "plain"},
+    {"code": "XI", "title": "Model Bank Guarantee for e-Performance Security", "medium": "bank"},
+    {"code": "XII", "title": "Indemnity Bond", "stamp_paper": "Rs.100 non-judicial"}
+  ],
+  "checklist_upload": [
+    "Scanned copy of Bid Security (EMD)",
+    "Self-attested passport photo pasted on Annexure-I",
+    "PAN + ITR for FY 2023-24, 2024-25, 2025-26",
+    "GST registration certificate",
+    "Valid Provident Fund registration",
+    "Valid ESI registration",
+    "Proof of average annual turnover with audited balance sheet",
+    "Duly filled and signed Annexure I, VII, IX, X, II, VIII"
+  ]
+}

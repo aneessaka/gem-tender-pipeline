@@ -1,0 +1,29 @@
+{% extends "_base.html" %}
+{% block content %}
+<div class="annex-tag">ANNEXURE-II</div>
+<div class="note">To be typed on a &lsquo;LETTER HEAD&rsquo; of outsourced agency / Bidder, duly signed and stamped
+after Bid start Date/Time and before Bid end Date/Time</div>
+<h1 class="doc">PROOF OF DELHI OFFICE ADDRESS</h1>
+
+<p class="ref">Ref. Bid No. <span class="fill">{{ gem_bid_no }}</span> &nbsp; Bid date
+<span class="fill">{{ bid_date }}</span> &nbsp; Item category:
+<b><u>{{ tender.item_category }}</u></b></p>
+
+<p style="text-align:left">
+I, <span class="fill">{{ firm.signatory.name }}</span> {{ firm.signatory.relation }},
+Resident of <span class="fill">{{ firm.signatory.resident_of }}</span>, do solemnly pledge and affirm.</p>
+
+<p style="text-align:left">
+That I am the {{ firm.signatory.designation | lower }} of
+M/s <span class="fill">{{ firm.legal_name }}</span>. I want my
+<span class="fill">{{ delhi_proof_document }}</span> to be considered as documentary evidence of
+Delhi office address proof of my firm
+M/s <span class="fill">{{ firm.legal_name }}, {{ firm.registered_address }}</span>.</p>
+
+<div class="stamp-strip" style="text-align:left">
+<b>Note:</b> Only Company/firm rent agreement registered with concerned sub-registrar Office / Registry of
+property / GST Certificate / Company Registration / Agency Legal Status accepted for proof of Delhi Office
+address along with duly filled Annexure-II.
+</div>
+<p class="muted">Enclosed herewith: {{ delhi_proof_document }} (self-attested).</p>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "_base.html" %}
+{% block content %}
+<div class="stamp-strip">
+  TO BE EXECUTED ON Rs. 100/- NON-JUDICIAL STAMP PAPER<br>
+  <span class="muted">Stamp paper serial no. ____________________ &nbsp; dated ____________</span>
+</div>
+<div class="annex-tag">Annexure-X</div>
+<h1 class="doc">FORMAT OF UNDERTAKING REGARDING NO CRIMINAL LIABILITY</h1>
+<h2 class="sub">UNDERTAKING</h2>
+
+<ol class="terms">
+  <li>I, <span class="fill">{{ firm.signatory.name }}</span> {{ firm.signatory.relation }},
+      R/o <span class="fill">{{ firm.signatory.resident_of }}</span>, am fully and lawfully authorised to
+      sign this undertaking on behalf of the bidder
+      <b>M/s {{ firm.legal_name }}</b>, having its registered address at
+      {{ firm.registered_address }}, in regard to the tender for Nursing Orderlies in
+      Dr. N.C. Joshi Memorial Hospital of Delhi Government.</li>
+  <li>I hereby submit that the bidder or any of its directors / proprietors / partners have never been
+      blacklisted by any Government agency and there is no Anti-corruption / CBI case pending against
+      the bidding firm(s) or its directors.</li>
+  <li>I hereby submit that the bidder or any of its directors / proprietors / partners have never been
+      convicted in a court of law.</li>
+</ol>
+<p class="muted">Verified at {{ place }} on {{ today }} that the contents above are true and correct to the
+best of my knowledge and belief, and nothing material has been concealed therefrom.</p>
+{% endblock %}

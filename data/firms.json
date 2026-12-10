@@ -1,0 +1,137 @@
+{
+  "_readme": "Master firm database. In production this lives in Supabase (tables: firms, turnover_years, work_orders, registrations, blacklist_records, brand_assets). This JSON mirrors that schema 1:1 so the demo runs without a DB. Data below is illustrative - replace with the client's real 6 entities.",
+  "firms": [
+    {
+      "firm_id": "F01",
+      "legal_name": "Aarav Manpower Services",
+      "constitution": "Proprietorship",
+      "registered_address": "12/4, Gali No. 3, Karol Bagh, New Delhi - 110005",
+      "state": "Delhi",
+      "in_delhi_ncr": true,
+      "pan": "AAFPA1234K",
+      "gstin": "07AAFPA1234K1Z5",
+      "udyam": {"registered": true, "number": "UDYAM-DL-03-0012345", "category": "Small", "nic_codes": ["78100", "78300"]},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": true, "CLRA_LICENCE": true},
+      "employee_count": 145,
+      "turnover_inr": {"2023-24": 7650000, "2024-25": 8480000, "2025-26": 9320000},
+      "work_orders": [
+        {"client": "ESIC Hospital, Rohini", "sector": "GOI", "scope": "Nursing orderlies - 22 posts", "value_inr": 9100000, "completed_on": "2025-06-30"},
+        {"client": "Delhi Govt. Dispensary Cluster (GNCTD)", "sector": "GNCTD", "scope": "Sanitation + orderly manpower", "value_inr": 7400000, "completed_on": "2024-11-15"},
+        {"client": "Max Super Speciality (Private)", "sector": "Private", "scope": "Housekeeping manpower - 30 posts", "value_inr": 5200000, "completed_on": "2025-02-28"}
+      ],
+      "blacklist_records": [],
+      "signatory": {"name": "Aarav Sharma", "relation": "S/o Ramesh Sharma", "designation": "Proprietor", "resident_of": "Karol Bagh, New Delhi", "phone": "011-45678901", "mobile": "98100 11223", "email": "bids@aaravmanpower.in"},
+      "brand": {"letterhead_color": "#1d4ed8", "accent": "#0f172a", "tagline": "Healthcare Manpower & Facility Services"}
+    },
+    {
+      "firm_id": "F02",
+      "legal_name": "Shakti Facility Solutions LLP",
+      "constitution": "LLP",
+      "registered_address": "B-27, Second Floor, Naraina Industrial Area Phase-I, New Delhi - 110028",
+      "state": "Delhi",
+      "in_delhi_ncr": true,
+      "pan": "AALFS5678M",
+      "gstin": "07AALFS5678M1ZP",
+      "udyam": {"registered": true, "number": "UDYAM-DL-06-0067890", "category": "Small", "nic_codes": ["81210", "81300"]},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": true, "CLRA_LICENCE": true},
+      "employee_count": 210,
+      "turnover_inr": {"2023-24": 6600000, "2024-25": 7150000, "2025-26": 7550000},
+      "work_orders": [
+        {"client": "AIIMS Jhajjar (GOI)", "sector": "GOI", "scope": "Patient care attendants - 18 posts", "value_inr": 6800000, "completed_on": "2025-04-10"},
+        {"client": "Fortis Healthcare (Private)", "sector": "Private", "scope": "Facility manpower", "value_inr": 4100000, "completed_on": "2024-09-20"}
+      ],
+      "blacklist_records": [],
+      "signatory": {"name": "Neha Kapoor", "relation": "D/o Suresh Kapoor", "designation": "Designated Partner", "resident_of": "Naraina, New Delhi", "phone": "011-25896314", "mobile": "98711 44556", "email": "tenders@shaktifacility.co.in"},
+      "brand": {"letterhead_color": "#047857", "accent": "#064e3b", "tagline": "Integrated Facility Management"}
+    },
+    {
+      "firm_id": "F03",
+      "legal_name": "Veer Healthcare Staffing Pvt. Ltd.",
+      "constitution": "Private Limited",
+      "registered_address": "Plot 44, Sector 63, Noida, Uttar Pradesh - 201301",
+      "state": "Uttar Pradesh (NCR)",
+      "in_delhi_ncr": true,
+      "pan": "AACCV9012Q",
+      "gstin": "09AACCV9012Q1ZB",
+      "udyam": {"registered": true, "number": "UDYAM-UP-28-0034567", "category": "Micro", "nic_codes": ["78200"]},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": false, "CLRA_LICENCE": true},
+      "employee_count": 62,
+      "turnover_inr": {"2023-24": 4200000, "2024-25": 4850000, "2025-26": 5350000},
+      "work_orders": [
+        {"client": "District Hospital Gautam Budh Nagar", "sector": "State Govt", "scope": "Ward boys - 12 posts", "value_inr": 3400000, "completed_on": "2025-07-31"},
+        {"client": "Yatharth Hospital (Private)", "sector": "Private", "scope": "Nursing support staff", "value_inr": 2900000, "completed_on": "2025-01-18"},
+        {"client": "CGHS Wellness Centre, Noida", "sector": "GOI", "scope": "Orderly manpower", "value_inr": 2100000, "completed_on": "2024-12-05"},
+        {"client": "Sharda Hospital (Private)", "sector": "Private", "scope": "Attendant manpower", "value_inr": 1800000, "completed_on": "2024-08-22"}
+      ],
+      "blacklist_records": [],
+      "signatory": {"name": "Vikram Yadav", "relation": "S/o Mahendra Yadav", "designation": "Director", "resident_of": "Sector 62, Noida", "phone": "0120-4567890", "mobile": "99105 77889", "email": "bids@veerstaffing.com"},
+      "brand": {"letterhead_color": "#b45309", "accent": "#78350f", "tagline": "Healthcare Staffing Specialists"}
+    },
+    {
+      "firm_id": "F04",
+      "legal_name": "Nirmal Enterprises",
+      "constitution": "Partnership",
+      "registered_address": "27-A, Ring Road, Lajpat Nagar-III, New Delhi - 110024",
+      "state": "Delhi",
+      "in_delhi_ncr": true,
+      "pan": "AAKFN3456R",
+      "gstin": "07AAKFN3456R1ZQ",
+      "udyam": {"registered": false, "number": null, "category": null, "nic_codes": []},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": true, "CLRA_LICENCE": true},
+      "employee_count": 175,
+      "turnover_inr": {"2023-24": 8900000, "2024-25": 9600000, "2025-26": 10100000},
+      "work_orders": [
+        {"client": "Safdarjung Hospital (GOI)", "sector": "GOI", "scope": "Hospital orderly services - 25 posts", "value_inr": 11200000, "completed_on": "2025-03-31"}
+      ],
+      "blacklist_records": [],
+      "signatory": {"name": "Nirmal Kumar Gupta", "relation": "S/o Devi Dayal Gupta", "designation": "Managing Partner", "resident_of": "Lajpat Nagar, New Delhi", "phone": "011-29812345", "mobile": "98186 33221", "email": "nirmal.tenders@gmail.com"},
+      "brand": {"letterhead_color": "#7c3aed", "accent": "#4c1d95", "tagline": "Manpower & Support Services since 2009"}
+    },
+    {
+      "firm_id": "F05",
+      "legal_name": "Om Sai Services",
+      "constitution": "Proprietorship",
+      "registered_address": "SCO 18, Sector 14, Gurugram, Haryana - 122001",
+      "state": "Haryana (NCR)",
+      "in_delhi_ncr": true,
+      "pan": "AEXPO7890L",
+      "gstin": "06AEXPO7890L1ZD",
+      "udyam": {"registered": true, "number": "UDYAM-HR-05-0045678", "category": "Small", "nic_codes": ["78100"]},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": true, "CLRA_LICENCE": false},
+      "employee_count": 98,
+      "turnover_inr": {"2023-24": 6050000, "2024-25": 6600000, "2025-26": 7150000},
+      "work_orders": [
+        {"client": "Civil Hospital Gurugram", "sector": "State Govt", "scope": "Orderly + attendant manpower", "value_inr": 5600000, "completed_on": "2025-05-20"},
+        {"client": "Medanta (Private)", "sector": "Private", "scope": "Support manpower - 20 posts", "value_inr": 4300000, "completed_on": "2024-10-11"},
+        {"client": "ESIC Model Hospital, Gurugram", "sector": "GOI", "scope": "Nursing orderlies", "value_inr": 3900000, "completed_on": "2025-08-14"}
+      ],
+      "blacklist_records": [],
+      "signatory": {"name": "Sachin Ahlawat", "relation": "S/o Ranbir Ahlawat", "designation": "Proprietor", "resident_of": "Sector 14, Gurugram", "phone": "0124-4012345", "mobile": "98991 66778", "email": "omsaiservices.tender@gmail.com"},
+      "brand": {"letterhead_color": "#be123c", "accent": "#881337", "tagline": "Hospital Support Manpower"}
+    },
+    {
+      "firm_id": "F06",
+      "legal_name": "Kanishk Integrated Services",
+      "constitution": "Proprietorship",
+      "registered_address": "D-9, Community Centre, Janakpuri, New Delhi - 110058",
+      "state": "Delhi",
+      "in_delhi_ncr": true,
+      "pan": "AGTPK2345N",
+      "gstin": "07AGTPK2345N1ZH",
+      "udyam": {"registered": true, "number": "UDYAM-DL-01-0078901", "category": "Small", "nic_codes": ["78100", "78200"]},
+      "registrations": {"PAN": true, "GST": true, "EPF": true, "ESIC": true, "CLRA_LICENCE": true},
+      "employee_count": 320,
+      "turnover_inr": {"2023-24": 11400000, "2024-25": 12600000, "2025-26": 13800000},
+      "work_orders": [
+        {"client": "LNJP Hospital (GNCTD)", "sector": "GNCTD", "scope": "Nursing orderlies - 40 posts", "value_inr": 16800000, "completed_on": "2025-06-30"},
+        {"client": "GTB Hospital (GNCTD)", "sector": "GNCTD", "scope": "Ward attendants", "value_inr": 12400000, "completed_on": "2024-12-31"},
+        {"client": "RML Hospital (GOI)", "sector": "GOI", "scope": "Orderly services", "value_inr": 9800000, "completed_on": "2025-04-15"}
+      ],
+      "blacklist_records": [
+        {"authority": "Municipal Corporation of Delhi", "reason": "Delay in wage disbursement to outsourced staff", "from": "2024-08-01", "until": "2027-07-31", "active": true}
+      ],
+      "signatory": {"name": "Kanishk Malhotra", "relation": "S/o Rajiv Malhotra", "designation": "Proprietor", "resident_of": "Janakpuri, New Delhi", "phone": "011-25534567", "mobile": "98733 99001", "email": "kanishk.bids@kis.co.in"},
+      "brand": {"letterhead_color": "#0369a1", "accent": "#0c4a6e", "tagline": "Integrated Hospital Services"}
+    }
+  ]
+}

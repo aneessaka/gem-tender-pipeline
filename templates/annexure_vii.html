@@ -1,0 +1,34 @@
+{% extends "_base.html" %}
+{% block content %}
+<div class="annex-tag">Annexure-VII</div>
+<div class="note">Undertaking must be submitted on LETTER HEAD of Agency of contract on GeM</div>
+<h1 class="doc">UNDERTAKING</h1>
+
+<p class="ref">Ref. BID no. <span class="fill">{{ gem_bid_no }}</span> &nbsp; Bid date
+<span class="fill">{{ bid_date }}</span><br>
+Item Category: <b>{{ tender.item_category }}</b> and GeM Contract no.
+<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+dated <span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></p>
+
+<p style="text-align:justify">
+I, <span class="fill">{{ firm.signatory.name }}</span> {{ firm.signatory.relation }},
+{{ firm.signatory.designation }} of M/s <span class="fill">{{ firm.legal_name }}</span>,
+do hereby certify that I have issued / shall issue the following items to all outsourced
+manpower (Nursing Orderly) deployed at this Hospital w.e.f.
+<span class="fill">the date of commencement of the contract</span> under GeM contract no.
+<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+dated <span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>:</p>
+
+<ol class="terms" style="margin-left:8px">
+  <li>Uniform</li>
+  <li>Identity Card</li>
+  <li>ESIC card</li>
+  <li>Others: safety footwear, name badge and duty roster card</li>
+</ol>
+
+<p style="text-align:justify">
+If any outsourced manpower (Nursing Orderly) reports to duty without Uniform &amp; Identity card, the
+Hospital has the right to impose a penalty as deemed fit, as per SLA. I accept this condition without
+reservation on behalf of M/s {{ firm.legal_name }}.</p>
+{% endblock %}
+{% set sign_caption = "Yours Faithfully" %}

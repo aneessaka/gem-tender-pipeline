@@ -1,0 +1,149 @@
+[
+  {
+    "firm_id": "F01",
+    "legal_name": "Aarav Manpower Services",
+    "output_dir": "/home/claude/gem_pipeline/out/F01",
+    "documents": [
+      {
+        "code": "I",
+        "title": "Tender Form",
+        "file": "Aarav_Manpower_Services_Annexure-I.pdf",
+        "on_letterhead": false,
+        "size_kb": 57.2
+      },
+      {
+        "code": "II",
+        "title": "Proof of Delhi Office Address",
+        "file": "Aarav_Manpower_Services_Annexure-II.pdf",
+        "on_letterhead": true,
+        "size_kb": 100.8
+      },
+      {
+        "code": "VII",
+        "title": "Undertaking - Uniform, ID Card and ESIC Card",
+        "file": "Aarav_Manpower_Services_Annexure-VII.pdf",
+        "on_letterhead": true,
+        "size_kb": 100.4
+      },
+      {
+        "code": "IX",
+        "title": "Check List for Submission of Online Bid",
+        "file": "Aarav_Manpower_Services_Annexure-IX.pdf",
+        "on_letterhead": false,
+        "size_kb": 53.1
+      },
+      {
+        "code": "X",
+        "title": "Undertaking regarding No Criminal Liability",
+        "file": "Aarav_Manpower_Services_Annexure-X.pdf",
+        "on_letterhead": false,
+        "size_kb": 52.0
+      },
+      {
+        "code": "BUNDLE",
+        "title": "Merged compliance bundle",
+        "file": "Aarav_Manpower_Services_COMPLIANCE_BUNDLE.pdf",
+        "on_letterhead": false,
+        "size_kb": 362.0
+      }
+    ]
+  },
+  {
+    "firm_id": "F02",
+    "legal_name": "Shakti Facility Solutions LLP",
+    "output_dir": "/home/claude/gem_pipeline/out/F02",
+    "documents": [
+      {
+        "code": "I",
+        "title": "Tender Form",
+        "file": "Shakti_Facility_Solutions_LLP_Annexure-I.pdf",
+        "on_letterhead": false,
+        "size_kb": 58.4
+      },
+      {
+        "code": "II",
+        "title": "Proof of Delhi Office Address",
+        "file": "Shakti_Facility_Solutions_LLP_Annexure-II.pdf",
+        "on_letterhead": true,
+        "size_kb": 98.3
+      },
+      {
+        "code": "VII",
+        "title": "Undertaking - Uniform, ID Card and ESIC Card",
+        "file": "Shakti_Facility_Solutions_LLP_Annexure-VII.pdf",
+        "on_letterhead": true,
+        "size_kb": 98.0
+      },
+      {
+        "code": "IX",
+        "title": "Check List for Submission of Online Bid",
+        "file": "Shakti_Facility_Solutions_LLP_Annexure-IX.pdf",
+        "on_letterhead": false,
+        "size_kb": 53.9
+      },
+      {
+        "code": "X",
+        "title": "Undertaking regarding No Criminal Liability",
+        "file": "Shakti_Facility_Solutions_LLP_Annexure-X.pdf",
+        "on_letterhead": false,
+        "size_kb": 53.0
+      },
+      {
+        "code": "BUNDLE",
+        "title": "Merged compliance bundle",
+        "file": "Shakti_Facility_Solutions_LLP_COMPLIANCE_BUNDLE.pdf",
+        "on_letterhead": false,
+        "size_kb": 360.0
+      }
+    ]
+  },
+  {
+    "firm_id": "F04",
+    "legal_name": "Nirmal Enterprises",
+    "output_dir": "/home/claude/gem_pipeline/out/F04",
+    "documents": [
+      {
+        "code": "I",
+        "title": "Tender Form",
+        "file": "Nirmal_Enterprises_Annexure-I.pdf",
+        "on_letterhead": false,
+        "size_kb": 55.6
+      },
+      {
+        "code": "II",
+        "title": "Proof of Delhi Office Address",
+        "file": "Nirmal_Enterprises_Annexure-II.pdf",
+        "on_letterhead": true,
+        "size_kb": 93.5
+      },
+      {
+        "code": "VII",
+        "title": "Undertaking - Uniform, ID Card and ESIC Card",
+        "file": "Nirmal_Enterprises_Annexure-VII.pdf",
+        "on_letterhead": true,
+        "size_kb": 93.1
+      },
+      {
+        "code": "IX",
+        "title": "Check List for Submission of Online Bid",
+        "file": "Nirmal_Enterprises_Annexure-IX.pdf",
+        "on_letterhead": false,
+        "size_kb": 51.2
+      },
+      {
+        "code": "X",
+        "title": "Undertaking regarding No Criminal Liability",
+        "file": "Nirmal_Enterprises_Annexure-X.pdf",
+        "on_letterhead": false,
+        "size_kb": 49.9
+      },
+      {
+        "code": "BUNDLE",
+        "title": "Merged compliance bundle",
+        "file": "Nirmal_Enterprises_COMPLIANCE_BUNDLE.pdf",
+        "on_letterhead": false,
+        "size_kb": 341.7
+      }
+    ]
+  }
+]

@@ -1,0 +1,686 @@
+{
+  "tender": {
+    "tender_ref": "F. 8(12)/25-26/JMH",
+    "gem_bid_no": null,
+    "buyer": "Office of the Medical Superintendent, Dr. N.C. Joshi Memorial Hospital, Govt. of NCT of Delhi, Karol Bagh, New Delhi-110005",
+    "title": "Notice Inviting Tender for Nursing Orderlies on Outsourced Basis",
+    "item_category": "Healthcare Human Resource Outsourcing Services",
+    "bid_system": "Single packet",
+    "quantity": {
+      "value": 28,
+      "unit": "Nursing Orderlies"
+    },
+    "estimated_value_inr": 17200230,
+    "estimated_value_basis": "Approx. for 2 years including G.S.T.",
+    "contract_period_months": 24,
+    "extension_months": 12,
+    "bid_validity_days": 120
+  },
+  "extraction_meta": {
+    "source_file": "sample_tender.pdf",
+    "pages": 26,
+    "text_layer_present": false,
+    "extraction_mode": "vision_llm_ocr",
+    "model": "gemini-2.5-flash",
+    "extracted_at": "2026-09-12",
+    "overall_confidence": 0.93,
+    "notes": [
+      "PDF produced by Adobe Scan for Android - zero embedded text, full page-image OCR required.",
+      "Annexure-VIII arithmetic is internally inconsistent in the source: 25595.58 x 28 = 716676.24/month, but the total line reads '694032.08 x 24'. 17200230 / 24 = 716676.25, so the 694032.08 figure appears to be a typo in the tender. Threshold math uses the stated total of 17200230."
+    ]
+  },
+  "screened_on": "2026-09-12",
+  "summary": {
+    "total": 6,
+    "eligible": 1,
+    "conditional": 2,
+    "ineligible": 3
+  },
+  "one_bid_rule": {
+    "applies": true,
+    "clause": "3",
+    "text": "A bidder may submit only ONE tender. Participation in more than one bid makes the bids liable to rejection.",
+    "note": "Critical for a multi-entity bidder. Firms sharing a director, proprietor, signatory, address, phone or email can be read as the same bidder. The screener must surface a collision warning before more than one firm is submitted against this tender.",
+    "qualifying_firms": [
+      "F01",
+      "F02",
+      "F04"
+    ],
+    "recommended_bidder": "F01",
+    "recommended_reason": "Aarav Manpower Services carries the widest turnover margin (1.23x the bar) with 3 qualifying order(s) and an EMD exemption.",
+    "collisions": []
+  },
+  "scorecards": [
+    {
+      "firm_id": "F01",
+      "legal_name": "Aarav Manpower Services",
+      "constitution": "Proprietorship",
+      "verdict": "ELIGIBLE",
+      "headline": "Meets every stated criterion directly",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": true,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 84,83,333",
+          "margin": "+23.3%",
+          "reason": "3-year average clears the 40% bar with 23.3% headroom.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "3 order(s), largest Rs. 91,00,000",
+          "margin": "",
+          "reason": "3 order(s) completed since Sep 2024; largest Rs. 91,00,000.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Delhi",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": true,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "all on file",
+          "margin": "",
+          "reason": "PAN, GST, EPF, ESIC and CLRA licence all on file; checklist items 3-6 satisfied.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": true,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Clean",
+          "margin": "",
+          "reason": "Clean record - Annexure-X undertaking can be signed truthfully.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "info",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Exempt",
+          "margin": "",
+          "reason": "Udyam Small with NIC 78100, 78300 (Division-78). EMD exempt on filing a Bid Security Declaration.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [],
+      "blockers": [],
+      "emd_payable_inr": 0,
+      "emd_exempt": true,
+      "documents": [
+        "I",
+        "II",
+        "VII",
+        "VIII",
+        "IX",
+        "X"
+      ],
+      "metrics": {
+        "avg_turnover_inr": 8483333,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 1.233,
+        "qualifying_orders": 3,
+        "largest_order_inr": 9100000,
+        "udyam_category": "Small"
+      }
+    },
+    {
+      "firm_id": "F02",
+      "legal_name": "Shakti Facility Solutions LLP",
+      "constitution": "LLP",
+      "verdict": "CONDITIONALLY_ELIGIBLE",
+      "headline": "Qualifies once 1 item(s) are closed",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": true,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 71,00,000",
+          "margin": "+3.2%",
+          "reason": "3-year average clears the 40% bar with 3.2% headroom.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "2 order(s), largest Rs. 68,00,000",
+          "margin": "",
+          "reason": "2 qualifying order(s), but the largest is Rs. 68,00,000 - below the Rs. 68,80,092 internal bar. Passes the stated requirement; weak on technical evaluation.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Delhi",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": true,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "all on file",
+          "margin": "",
+          "reason": "PAN, GST, EPF, ESIC and CLRA licence all on file; checklist items 3-6 satisfied.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": true,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Clean",
+          "margin": "",
+          "reason": "Clean record - Annexure-X undertaking can be signed truthfully.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "action",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Rs. 3,44,005 payable",
+          "margin": "",
+          "reason": "Udyam registered but NIC codes 81210, 81300 fall outside Division-78 (employment activities). Clause 8.5 grants the exemption only for Division-78, so Rs. 3,44,005 FDR/BG is payable.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [
+        "Udyam registered but NIC codes 81210, 81300 fall outside Division-78 (employment activities). Clause 8.5 grants the exemption only for Division-78, so Rs. 3,44,005 FDR/BG is payable."
+      ],
+      "blockers": [],
+      "emd_payable_inr": 344005,
+      "emd_exempt": false,
+      "documents": [
+        "I",
+        "II",
+        "VII",
+        "VIII",
+        "IX",
+        "X"
+      ],
+      "metrics": {
+        "avg_turnover_inr": 7100000,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 1.032,
+        "qualifying_orders": 2,
+        "largest_order_inr": 6800000,
+        "udyam_category": "Small"
+      }
+    },
+    {
+      "firm_id": "F03",
+      "legal_name": "Veer Healthcare Staffing Pvt. Ltd.",
+      "constitution": "Private Limited",
+      "verdict": "NOT_ELIGIBLE",
+      "headline": "3-year average annual turnover (FY 2023-24 to 2025-26) not met",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": false,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 48,00,000",
+          "margin": "-30.2%",
+          "reason": "Short by Rs. 20,80,092 (30.2%). Buyer has NOT offered an MSE/Startup turnover waiver in this tender (clause 2.4 and ATC are silent), so Udyam status cannot rescue this.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "3 order(s), largest Rs. 34,00,000",
+          "margin": "",
+          "reason": "3 qualifying order(s), but the largest is Rs. 34,00,000 - below the Rs. 68,80,092 internal bar. Passes the stated requirement; weak on technical evaluation.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Uttar Pradesh (NCR)",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": false,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "missing: ESIC",
+          "margin": "",
+          "reason": "ESIC not on file. Checklist (Annexure-IX) makes these mandatory uploads - bid is liable to be treated non-responsive without them.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": true,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Clean",
+          "margin": "",
+          "reason": "Clean record - Annexure-X undertaking can be signed truthfully.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "info",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Exempt",
+          "margin": "",
+          "reason": "Udyam Micro with NIC 78200 (Division-78). EMD exempt on filing a Bid Security Declaration.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [],
+      "blockers": [
+        "3-year average annual turnover (FY 2023-24 to 2025-26): Short by Rs. 20,80,092 (30.2%). Buyer has NOT offered an MSE/Startup turnover waiver in this tender (clause 2.4 and ATC are silent), so Udyam status cannot rescue this."
+      ],
+      "emd_payable_inr": 0,
+      "emd_exempt": true,
+      "documents": [],
+      "metrics": {
+        "avg_turnover_inr": 4800000,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 0.698,
+        "qualifying_orders": 3,
+        "largest_order_inr": 3400000,
+        "udyam_category": "Micro"
+      }
+    },
+    {
+      "firm_id": "F04",
+      "legal_name": "Nirmal Enterprises",
+      "constitution": "Partnership",
+      "verdict": "CONDITIONALLY_ELIGIBLE",
+      "headline": "Qualifies once 1 item(s) are closed",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": true,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 95,33,333",
+          "margin": "+38.6%",
+          "reason": "3-year average clears the 40% bar with 38.6% headroom.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "1 order(s), largest Rs. 1,12,00,000",
+          "margin": "",
+          "reason": "1 order(s) completed since Sep 2024; largest Rs. 1,12,00,000.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Delhi",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": true,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "all on file",
+          "margin": "",
+          "reason": "PAN, GST, EPF, ESIC and CLRA licence all on file; checklist items 3-6 satisfied.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": true,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Clean",
+          "margin": "",
+          "reason": "Clean record - Annexure-X undertaking can be signed truthfully.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "action",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Rs. 3,44,005 payable",
+          "margin": "",
+          "reason": "Not Udyam registered - full Rs. 3,44,005 EMD payable as FDR/BG from a nationalised bank.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [
+        "Not Udyam registered - full Rs. 3,44,005 EMD payable as FDR/BG from a nationalised bank."
+      ],
+      "blockers": [],
+      "emd_payable_inr": 344005,
+      "emd_exempt": false,
+      "documents": [
+        "I",
+        "II",
+        "VII",
+        "VIII",
+        "IX",
+        "X"
+      ],
+      "metrics": {
+        "avg_turnover_inr": 9533333,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 1.386,
+        "qualifying_orders": 1,
+        "largest_order_inr": 11200000,
+        "udyam_category": null
+      }
+    },
+    {
+      "firm_id": "F05",
+      "legal_name": "Om Sai Services",
+      "constitution": "Proprietorship",
+      "verdict": "NOT_ELIGIBLE",
+      "headline": "3-year average annual turnover (FY 2023-24 to 2025-26) not met",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": false,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 66,00,000",
+          "margin": "-4.1%",
+          "reason": "Short by Rs. 2,80,092 (4.1%). Buyer has NOT offered an MSE/Startup turnover waiver in this tender (clause 2.4 and ATC are silent), so Udyam status cannot rescue this.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "3 order(s), largest Rs. 56,00,000",
+          "margin": "",
+          "reason": "3 qualifying order(s), but the largest is Rs. 56,00,000 - below the Rs. 68,80,092 internal bar. Passes the stated requirement; weak on technical evaluation.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Haryana (NCR)",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": false,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "missing: CLRA_LICENCE",
+          "margin": "",
+          "reason": "CLRA_LICENCE not on file. Checklist (Annexure-IX) makes these mandatory uploads - bid is liable to be treated non-responsive without them.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": true,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Clean",
+          "margin": "",
+          "reason": "Clean record - Annexure-X undertaking can be signed truthfully.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "info",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Exempt",
+          "margin": "",
+          "reason": "Udyam Small with NIC 78100 (Division-78). EMD exempt on filing a Bid Security Declaration.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [],
+      "blockers": [
+        "3-year average annual turnover (FY 2023-24 to 2025-26): Short by Rs. 2,80,092 (4.1%). Buyer has NOT offered an MSE/Startup turnover waiver in this tender (clause 2.4 and ATC are silent), so Udyam status cannot rescue this."
+      ],
+      "emd_payable_inr": 0,
+      "emd_exempt": true,
+      "documents": [],
+      "metrics": {
+        "avg_turnover_inr": 6600000,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 0.959,
+        "qualifying_orders": 3,
+        "largest_order_inr": 5600000,
+        "udyam_category": "Small"
+      }
+    },
+    {
+      "firm_id": "F06",
+      "legal_name": "Kanishk Integrated Services",
+      "constitution": "Proprietorship",
+      "verdict": "NOT_ELIGIBLE",
+      "headline": "Non-blacklisting / no criminal liability not met",
+      "checks": [
+        {
+          "criterion_id": "TURNOVER",
+          "label": "3-year average annual turnover (FY 2023-24 to 2025-26)",
+          "passed": true,
+          "severity": "hard",
+          "required": "Rs. 68,80,092  (40% of tender value)",
+          "actual": "Rs. 1,26,00,000",
+          "margin": "+83.1%",
+          "reason": "3-year average clears the 40% bar with 83.1% headroom.",
+          "source_clause": "2.4",
+          "source_page": 2,
+          "confidence": 0.96
+        },
+        {
+          "criterion_id": "EXPERIENCE",
+          "label": "Manpower work orders completed in preceding 24 months",
+          "passed": true,
+          "severity": "hard",
+          "required": "at least 1 completed order (no value bar stated)",
+          "actual": "3 order(s), largest Rs. 1,68,00,000",
+          "margin": "",
+          "reason": "3 order(s) completed since Sep 2024; largest Rs. 1,68,00,000.",
+          "source_clause": "6.1 (xvii)",
+          "source_page": 3,
+          "confidence": 0.88
+        },
+        {
+          "criterion_id": "LOCAL_OFFICE",
+          "label": "Registered office in Delhi / NCR",
+          "passed": true,
+          "severity": "hard",
+          "required": "Registered office within Delhi / NCR",
+          "actual": "Delhi",
+          "margin": "",
+          "reason": "Annexure-II to be generated on letterhead with the registered proof named.",
+          "source_clause": "1, Annexure-II",
+          "source_page": 1,
+          "confidence": 0.94
+        },
+        {
+          "criterion_id": "STATUTORY",
+          "label": "Statutory registrations",
+          "passed": true,
+          "severity": "action",
+          "required": "PAN + GST + EPF + ESIC + CLRA_LICENCE",
+          "actual": "all on file",
+          "margin": "",
+          "reason": "PAN, GST, EPF, ESIC and CLRA licence all on file; checklist items 3-6 satisfied.",
+          "source_clause": "6.1 (viii-xii), Annexure-I item 6-7",
+          "source_page": 3,
+          "confidence": 0.92
+        },
+        {
+          "criterion_id": "BLACKLISTING",
+          "label": "Non-blacklisting / no criminal liability",
+          "passed": false,
+          "severity": "hard",
+          "required": "No active blacklisting by any Government agency",
+          "actual": "Blacklisted until 2027-07-31",
+          "margin": "",
+          "reason": "Blacklisted by Municipal Corporation of Delhi until 2027-07-31 (Delay in wage disbursement to outsourced staff). Clause 17.2 lets the buyer terminate, and Annexure-X cannot be signed truthfully. Do not bid this entity.",
+          "source_clause": "17.2, Annexure-X",
+          "source_page": 6,
+          "confidence": 0.97
+        },
+        {
+          "criterion_id": "EMD",
+          "label": "Bid Security / EMD",
+          "passed": true,
+          "severity": "info",
+          "required": "Rs. 3,44,005 (2% of bid value) or Division-78 Udyam exemption",
+          "actual": "Exempt",
+          "margin": "",
+          "reason": "Udyam Small with NIC 78100, 78200 (Division-78). EMD exempt on filing a Bid Security Declaration.",
+          "source_clause": "8.4, 8.5, 14.2",
+          "source_page": 4,
+          "confidence": 0.95
+        }
+      ],
+      "action_items": [],
+      "blockers": [
+        "Non-blacklisting / no criminal liability: Blacklisted by Municipal Corporation of Delhi until 2027-07-31 (Delay in wage disbursement to outsourced staff). Clause 17.2 lets the buyer terminate, and Annexure-X cannot be signed truthfully. Do not bid this entity."
+      ],
+      "emd_payable_inr": 0,
+      "emd_exempt": true,
+      "documents": [],
+      "metrics": {
+        "avg_turnover_inr": 12600000,
+        "turnover_threshold_inr": 6880092,
+        "turnover_ratio": 1.831,
+        "qualifying_orders": 3,
+        "largest_order_inr": 16800000,
+        "udyam_category": "Small"
+      }
+    }
+  ]
+}

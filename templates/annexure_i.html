@@ -1,0 +1,71 @@
+{% extends "_base.html" %}
+{% block content %}
+<div class="annex-tag">(Annexure-I)</div>
+<h1 class="doc">TENDER FORM</h1>
+<div class="photo-box">Affix duly<br>attested<br>P.P. size<br>photograph<br>of the bidder</div>
+<table class="kv" style="width:58%">
+  <tr><td style="width:46%">Tender No.</td><td><span class="fill">{{ tender.tender_ref }}</span></td></tr>
+  <tr><td>Due date for tender</td><td><span class="fill">{{ due_date }}</span></td></tr>
+  <tr><td>Opening time &amp; date</td><td><span class="fill">{{ opening }}</span></td></tr>
+</table>
+<div style="clear:both"></div>
+
+<table class="form">
+  <tr><th style="width:6%">No</th><th>Item</th><th style="width:44%">Detail</th></tr>
+  <tr><td>1.</td><td class="sec" colspan="2">Details of Bidder</td></tr>
+  <tr><td></td><td class="lbl">Name of Bidding Entity</td><td><b>{{ firm.legal_name }}</b></td></tr>
+  <tr><td></td><td class="lbl">Registration number of the Bidding Entity</td><td>{{ firm.gstin }}{% if firm.udyam.registered %}<br><span class="muted">Udyam: {{ firm.udyam.number }} ({{ firm.udyam.category }})</span>{% endif %}</td></tr>
+  <tr><td></td><td class="lbl">Regd. Address</td><td>{{ firm.registered_address }}</td></tr>
+  <tr><td></td><td class="lbl">PAN No.</td><td>{{ firm.pan }}</td></tr>
+  <tr><td>2.</td><td class="sec" colspan="2">Details of Authorized Signatory of bidder for the tender</td></tr>
+  <tr><td></td><td class="lbl">Name</td><td>{{ firm.signatory.name }}</td></tr>
+  <tr><td></td><td class="lbl">Designation</td><td>{{ firm.signatory.designation }}</td></tr>
+  <tr><td></td><td class="lbl">Address</td><td>{{ firm.registered_address }}</td></tr>
+  <tr><td></td><td class="lbl">Office Telephone No.</td><td>{{ firm.signatory.phone }}</td></tr>
+  <tr><td></td><td class="lbl">Mobile No.</td><td>{{ firm.signatory.mobile }}</td></tr>
+  <tr><td></td><td class="lbl">Fax No.</td><td>&mdash;</td></tr>
+  <tr><td>3.</td><td class="sec" colspan="2">Details of Authorized Person of bidder to deal with</td></tr>
+  <tr><td></td><td class="lbl">Name</td><td>{{ firm.signatory.name }}</td></tr>
+  <tr><td></td><td class="lbl">Designation</td><td>{{ firm.signatory.designation }}</td></tr>
+  <tr><td></td><td class="lbl">Communication Address</td><td>{{ firm.registered_address }}</td></tr>
+  <tr><td></td><td class="lbl">Telephone No.</td><td>{{ firm.signatory.phone }}</td></tr>
+  <tr><td></td><td class="lbl">Email address</td><td>{{ firm.signatory.email }}</td></tr>
+  <tr><td>4.</td><td class="lbl">Details of the Authorized Signatory of the PSU</td><td>Not applicable &mdash; bidder is a {{ firm.constitution }}</td></tr>
+  <tr><td>5.</td><td class="sec" colspan="2">Details of earnest money deposited</td></tr>
+  <tr><td></td><td class="lbl">Amount</td><td>{% if emd_exempt %}<b>EXEMPT</b> &mdash; MSE (Udyam {{ firm.udyam.number }}, NIC Division-78) as per clause 8.5; Bid Security Declaration enclosed{% else %}<b>{{ emd_amount }}</b>{% endif %}</td></tr>
+  <tr><td></td><td class="lbl">FDR / BG No.</td><td>{% if emd_exempt %}&mdash;{% else %}<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>{% endif %}</td></tr>
+  <tr><td></td><td class="lbl">Date of issue</td><td>{% if emd_exempt %}&mdash;{% else %}<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>{% endif %}</td></tr>
+  <tr><td></td><td class="lbl">Name of the issuing authority</td><td>{% if emd_exempt %}&mdash;{% else %}<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>{% endif %}</td></tr>
+  <tr><td></td><td class="lbl">Validity till</td><td>{% if emd_exempt %}&mdash;{% else %}<span class="fill">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>{% endif %}</td></tr>
+  <tr><td>6.</td><td class="lbl">Confirm your organization employs more than 20 employees</td><td><b>{% if firm.employee_count > 20 %}Yes &mdash; {{ firm.employee_count }} employees on roll{% else %}No{% endif %}</b></td></tr>
+  <tr><td>7.</td><td class="lbl">a) PF Registration No.<br>b) ESI Registration No.<br>c) GST Registration No.</td>
+      <td>a) {{ "On record" if firm.registrations.EPF else "NOT AVAILABLE" }}<br>
+          b) {{ "On record" if firm.registrations.ESIC else "NOT AVAILABLE" }}<br>
+          c) {{ firm.gstin }}</td></tr>
+  <tr><td>8.</td><td class="lbl">Any other information</td>
+      <td>{{ firm.constitution }}; {{ qualifying_orders }} completed manpower work order(s) in the preceding 24 months; 3-year average annual turnover {{ avg_turnover }}.</td></tr>
+</table>
+
+<p style="margin-top:12px; text-align:justify; font-size:9.5pt">
+<b>9. Declaration by the contractor:-</b> This is to certify that I / We before signing this tender have read
+and fully understood all the terms and conditions and instruction contained herein and undertake myself /
+ourselves abide by the said terms and conditions.</p>
+{% endblock %}
+{% block signature %}
+<div class="sign-block">
+  <table class="sign-grid">
+    <tr>
+      <td style="width:44%">{% if seal %}<img class="seal-img" src="file://{{ seal }}">{% endif %}</td>
+      <td class="sign-right">
+        {% if signature %}<img class="sig-img" src="file://{{ signature }}"><br>{% endif %}
+        <div class="sig-line">(Signature of Tenderer)<br>
+          Name: <b>{{ firm.signatory.name }}</b><br>
+          Designation: {{ firm.signatory.designation }}<br>
+          Address: {{ firm.registered_address }}<br>
+          Phone No.(O): {{ firm.signatory.phone }}<br>
+          <span class="muted">Dated: {{ today }}</span></div>
+      </td>
+    </tr>
+  </table>
+</div>
+{% endblock %}
